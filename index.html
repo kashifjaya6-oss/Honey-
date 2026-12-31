@@ -1,35 +1,44 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Honey — Happy New Year 2027</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Honey — A Little 2027 Surprise</title>
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Georgia,serif;color:#fff;background:radial-gradient(ellipse at 18% 12%,#633d7e 0,transparent 36%),radial-gradient(ellipse at 85% 78%,#40265e 0,transparent 42%),#100d20;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#d8bfff 1px,transparent 1px);background-size:83px 83px,127px 127px;background-position:0 0,35px 48px;opacity:.36}
-main{position:relative;max-width:680px;margin:auto;padding:32px 20px 65px;text-align:center}.eyebrow{letter-spacing:4px;text-transform:uppercase;color:#e1c2ff;font:11px Arial,sans-serif}.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center}.glow{font-size:48px;filter:drop-shadow(0 0 15px #e4b9ff)}h1{font-size:clamp(43px,10vw,72px);line-height:1.04;margin:17px 0 10px;text-shadow:0 0 25px #b889ff66}.hero p{font:15px/1.7 Arial,sans-serif;color:#e6d9f4;max-width:430px}button{border:1px solid #dfc2ff;background:linear-gradient(135deg,#9868bd,#57377d);color:white;border-radius:30px;padding:14px 25px;font-size:14px;margin-top:22px;cursor:pointer;box-shadow:0 8px 30px #0005}section{margin:23px 0;padding:27px 22px;border:1px solid #ffffff28;border-radius:22px;background:#ffffff0d;backdrop-filter:blur(8px);text-align:left;opacity:0;transform:translateY(18px);transition:.7s}section.show{opacity:1;transform:none}h2{text-align:center;font-size:26px;color:#e7caff;margin:0 0 18px}section p,li{font:15px/1.85 Arial,sans-serif;color:#eee3f7}.letter{font:18px/1.9 Georgia,serif!important}ul{padding-left:22px}.hidden{display:none}.small{text-align:center;font:12px Arial,sans-serif;color:#bda8d1;margin-top:30px}.heart{position:fixed;bottom:-25px;animation:rise 9s linear infinite;opacity:.65;pointer-events:none}@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+:root{--pink:#ff8db8;--lav:#c8a7ff;--ink:#171126}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#38204e,#130f22 58%,#090812);color:#fff;font-family:system-ui,-apple-system,sans-serif;min-height:100vh;overflow-x:hidden}
+main{max-width:680px;margin:auto;padding:24px 18px 60px;text-align:center}
+.hero{padding:44px 12px 24px}.eyebrow{letter-spacing:3px;text-transform:uppercase;color:#e6c9ff;font-size:12px}
+h1{font-size:clamp(34px,9vw,58px);line-height:1.05;margin:16px 0;color:#ffe1ef;text-shadow:0 0 25px #d86ca8}
+.sub{color:#d9cbe8;line-height:1.7}.panel{background:#ffffff0d;border:1px solid #ffffff25;border-radius:22px;padding:22px;margin:18px 0;box-shadow:0 12px 40px #0004}
+h2{color:#ffd5e8;margin:4px 0 12px}.btn{border:0;border-radius:999px;padding:13px 20px;background:linear-gradient(120deg,#ff83ae,#ad83ff);color:#21132d;font-weight:800;font-size:15px;margin:7px;cursor:pointer}
+.btn.alt{background:#ffffff18;color:#fff;border:1px solid #ffffff35}.hidden{display:none}.firegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.fire{min-height:92px;border-radius:18px;border:1px solid #ffffff2b;background:linear-gradient(145deg,#44245d,#20152f);font-size:32px;cursor:pointer}
+.fire small{display:block;font-size:11px;color:#e8d6f5;margin-top:5px}.wish{color:#ffe0a8;font-weight:700;min-height:48px;margin:18px 0}
+.quizq{font-size:19px;font-weight:750;margin:18px 0}.answers{display:grid;gap:9px}.answers button{background:#ffffff12;border:1px solid #ffffff2b;color:white;padding:13px;border-radius:13px;font-size:14px}
+#feedback{min-height:48px;color:#ffd6e8;font-weight:650;margin-top:14px}.promise{padding:13px;margin:9px 0;background:#ffffff0d;border-radius:14px;text-align:left}
+.letter{line-height:1.85;color:#f3e8fb;text-align:left}.tiny{font-size:12px;color:#bdaecb;margin-top:28px}
+.spark{position:fixed;pointer-events:none;animation:rise 2.4s ease-out forwards;font-size:22px;z-index:9}@keyframes rise{0%{transform:translateY(0) scale(.5);opacity:1}100%{transform:translateY(-170px) scale(1.5);opacity:0}}
 </style>
 </head>
-<body>
-<main>
-<div class="hero">
-<div class="eyebrow">a little new year surprise for</div>
-<div class="glow">✦ 💌 ✦</div>
-<h1>Honey,<br>Happy New Year<br>2027</h1>
-<p>A little letter for someone who made my days brighter. I hope this year is as lovely as the memories we make.</p>
-<button onclick="openLetter()">Open your letter ✨</button>
-</div>
-<div id="content" class="hidden">
-<section><h2>Dear Honey 🤍</h2><p class="letter">Before 2027 begins, I just want to tell you how grateful I am to have you as my best friend. Thank you for every laugh, every random conversation, every silly moment and every time you made an ordinary day feel special. I may not say it every day, but your friendship genuinely means a lot to me.</p></section>
-<section><h2>My wishes for you 🌷</h2><p>Honey, I hope 2027 brings you endless happiness, peaceful days, good health, exciting opportunities and countless reasons to smile. May the things you've been quietly wishing for slowly find their way to you. I hope you always feel appreciated, supported and proud of how far you've come.</p></section>
-<section><h2>7 little promises 🤝</h2><ul><li>I'll try to be someone you can talk to without hesitation.</li><li>I'll cheer for your achievements, big or small.</li><li>I'll be honest with you and always respect you.</li><li>I'll keep our silly jokes and memories alive.</li><li>I'll support your dreams and your choices.</li><li>I'll listen when you need to share something.</li><li>I'll keep valuing this friendship as the years go by.</li></ul></section>
-<section><h2>A little reminder 🫂</h2><p class="letter">You don't have to be happy and strong every single day. I hope you give yourself the same kindness you give to others. Whatever 2027 brings, I hope it brings you more good days than difficult ones, and people who make you feel seen and valued.</p></section>
-<section><h2>Thank you, Honey ✨</h2><p class="letter">Thank you for being a beautiful part of my life. Here's to more laughter, more random talks, more unforgettable memories and another year of friendship. I hope we look back at the end of 2027 and smile at how much we lived and learned.</p><p style="text-align:center;color:#e7caff;font-size:20px">Happy New Year, Honey! 💗</p></section>
-<p class="small">Made with care · 2027</p>
-</div>
+<body><main>
+<section class="hero"><div class="eyebrow">a little surprise, made with love</div><h1>Hey, Honey! 💗<br>Welcome to 2027</h1><p class="sub">A tiny corner of the internet made just for you.<br>Take your time… there are surprises waiting.</p><button class="btn" onclick="start()">Start our little adventure ✨</button></section>
+<section class="panel" id="fireworks"><h2>🎆 Tap a firework</h2><p class="sub">Each one is hiding a little wish for your year.</p><div class="firegrid" id="firegrid"></div><div class="wish" id="wish">Choose any firework to reveal a wish.</div></section>
+<section class="panel"><h2>😂 Bestie: who is more likely?</h2><p class="sub">A very serious quiz. (Not serious at all.)</p><div class="quizq" id="question">Who takes longer to reply and then says “I was busy”?</div><div class="answers" id="answers"></div><div id="feedback"></div><button class="btn alt" onclick="nextQ()">Next question ➜</button></section>
+<section class="panel"><h2>🔐 Friendship password</h2><p class="sub">Solve this tiny bestie puzzle.</p><div class="quizq">What is stronger than Wi-Fi but still works from far away?</div><input id="answer" placeholder="Your answer…" style="width:100%;padding:14px;border-radius:12px;border:1px solid #ffffff44;background:#1d1730;color:white;font-size:16px"><button class="btn" onclick="solve()">Unlock the message</button><div id="unlock" class="wish"></div></section>
+<section class="panel"><h2>🌷 Four little promises</h2><div class="promise">1. I’ll always cheer for your little and big wins.</div><div class="promise">2. I’ll listen, even when your story has 27 plot twists.</div><div class="promise">3. We can disagree, tease each other, and still care.</div><div class="promise">4. I hope this year gives you more reasons to smile.</div><button class="btn alt" onclick="document.getElementById('promiseNote').classList.toggle('hidden')">One more promise?</button><p id="promiseNote" class="wish hidden">No matter how busy life gets, I hope we never stop making silly memories. 🤍</p></section>
+<section class="panel"><h2>💌 A note for you</h2><div class="letter">Before this year gets any further, I just want to say thank you for being part of my life. Thank you for the random talks, the laughs, the silly arguments and the moments when you understood me without needing a long explanation.<br><br>I hope 2027 is gentle with you. I hope you find peace on difficult days, confidence when things feel uncertain, and countless little reasons to be happy. Never forget how much your presence can mean to someone.<br><br>We may roast each other for absolutely no reason, but I’m genuinely grateful for this friendship. Keep being your wonderfully chaotic self. Here’s to more memories, more laughter and fewer “I’m bored” messages. 😂<br><br>Happy New Year, Honey. Always rooting for you. 💗</div></section>
+<section class="panel"><h2>🎁 Final surprise</h2><p class="sub">You made it to the end. One last little thing…</p><button class="btn" onclick="finale()">Open your final surprise 💝</button><div id="final" class="wish"></div></section>
+<div class="tiny">made for one very special bestie • 2027 ✨</div>
 </main>
 <script>
-function openLetter(){const c=document.getElementById('content');c.classList.remove('hidden');setTimeout(()=>{document.querySelectorAll('section').forEach((s,i)=>setTimeout(()=>s.classList.add('show'),i*220));c.scrollIntoView({behavior:'smooth'});},80)}
-for(let i=0;i<16;i++){let e=document.createElement('div');e.className='heart';e.textContent=['♡','✦','♥'][i%3];e.style.left=(Math.random()*100)+'%';e.style.animationDelay=(Math.random()*9)+'s';e.style.fontSize=(12+Math.random()*17)+'px';document.body.appendChild(e)}
-</script>
-</body></html>
+const wishes=["May your heart feel lighter and your days brighter. 💗","May the right people stay, and the wrong worries fade. 🌙","May you surprise yourself with how much you can do. ✨","May laughter find you on even the ordinary days. 😂","May every quiet wish find its way to you. 🌷","And please… may your phone battery last longer. 🔋"];
+const grid=document.getElementById('firegrid');
+wishes.forEach((w,i)=>{let b=document.createElement('button');b.className='fire';b.innerHTML='🎇<small>Wish '+(i+1)+'</small>';b.onclick=()=>{document.getElementById('wish').textContent=w;b.textContent='💥';burst(b)};grid.appendChild(b)});
+function burst(el){for(let i=0;i<12;i++){let s=document.createElement('span');s.className='spark';s.textContent=['✨','💖','⭐','🎉'][i%4];let r=el.getBoundingClientRect();s.style.left=(r.left+Math.random()*r.width)+'px';s.style.top=(r.top+20)+'px';document.body.appendChild(s);setTimeout(()=>s.remove(),2400)}}
+function start(){document.getElementById('fireworks').scrollIntoView({behavior:'smooth'});burst(document.querySelector('.hero'))}
+const qs=[["Who takes longer to reply and then says “I was busy”?","Me, obviously 😭","You, no doubt 😂","Both of us 🤝"],["Who starts a silly argument just for entertainment?","Me 😇","You 😏","We are equally guilty"],["Who says “last message” and sends 10 more?","Me","You","Our friendship has no ending 😂"],["Who would laugh at the worst possible moment?","Me 🤭","You 🤣","Both. No hope."]];
+let qi=0;function renderQ(){document.getElementById('question').textContent=qs[qi][0];let a=document.getElementById('answers');a.innerHTML='';qs[qi].slice(1).forEach(t=>{let b=document.createElement('button');b.textContent=t;b.onclick=()=>document.getElementById('feedback').textContent='Answer accepted. Friendship court has decided: both are suspicious. 😂';a.appendChild(b)})}function nextQ(){qi=(qi+1)%qs.length;document.getElementById('feedback').textContent='';renderQ()}renderQ();
+function solve(){let v=document.getElementById('answer').value.toLowerCase();document.getElementById('unlock').textContent=(v.includes('friend')||v.includes('bond')||v.includes('love'))?'Unlocked! The answer is our friendship — distance can’t delete it. 💗':'Hint: it is the bond between two besties. Try “friendship” 😉'}
+function finale(){document.getElementById('final').textContent='Plot twist: the real surprise is that you are appreciated more than this tiny website can ever explain. Happy 2027, Honey! 🥹💗';for(let i=0;i<30;i++)setTimeout(()=>burst(document.querySelector('#final')),i*45)}
+</script></body></html>
