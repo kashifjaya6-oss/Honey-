@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Honey — Happy New Year 2027</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Georgia,serif;color:#fff;background:radial-gradient(ellipse at 18% 12%,#633d7e 0,transparent 36%),radial-gradient(ellipse at 85% 78%,#40265e 0,transparent 42%),#100d20;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#d8bfff 1px,transparent 1px);background-size:83px 83px,127px 127px;background-position:0 0,35px 48px;opacity:.36}
+main{position:relative;max-width:680px;margin:auto;padding:32px 20px 65px;text-align:center}.eyebrow{letter-spacing:4px;text-transform:uppercase;color:#e1c2ff;font:11px Arial,sans-serif}.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center}.glow{font-size:48px;filter:drop-shadow(0 0 15px #e4b9ff)}h1{font-size:clamp(43px,10vw,72px);line-height:1.04;margin:17px 0 10px;text-shadow:0 0 25px #b889ff66}.hero p{font:15px/1.7 Arial,sans-serif;color:#e6d9f4;max-width:430px}button{border:1px solid #dfc2ff;background:linear-gradient(135deg,#9868bd,#57377d);color:white;border-radius:30px;padding:14px 25px;font-size:14px;margin-top:22px;cursor:pointer;box-shadow:0 8px 30px #0005}section{margin:23px 0;padding:27px 22px;border:1px solid #ffffff28;border-radius:22px;background:#ffffff0d;backdrop-filter:blur(8px);text-align:left;opacity:0;transform:translateY(18px);transition:.7s}section.show{opacity:1;transform:none}h2{text-align:center;font-size:26px;color:#e7caff;margin:0 0 18px}section p,li{font:15px/1.85 Arial,sans-serif;color:#eee3f7}.letter{font:18px/1.9 Georgia,serif!important}ul{padding-left:22px}.hidden{display:none}.small{text-align:center;font:12px Arial,sans-serif;color:#bda8d1;margin-top:30px}.heart{position:fixed;bottom:-25px;animation:rise 9s linear infinite;opacity:.65;pointer-events:none}@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+</style>
+</head>
+<body>
+<main>
+<div class="hero">
+<div class="eyebrow">a little new year surprise for</div>
+<div class="glow">✦ 💌 ✦</div>
+<h1>Honey,<br>Happy New Year<br>2027</h1>
+<p>A little letter for someone who made my days brighter. I hope this year is as lovely as the memories we make.</p>
+<button onclick="openLetter()">Open your letter ✨</button>
+</div>
+<div id="content" class="hidden">
+<section><h2>Dear Honey 🤍</h2><p class="letter">Before 2027 begins, I just want to tell you how grateful I am to have you as my best friend. Thank you for every laugh, every random conversation, every silly moment and every time you made an ordinary day feel special. I may not say it every day, but your friendship genuinely means a lot to me.</p></section>
+<section><h2>My wishes for you 🌷</h2><p>Honey, I hope 2027 brings you endless happiness, peaceful days, good health, exciting opportunities and countless reasons to smile. May the things you've been quietly wishing for slowly find their way to you. I hope you always feel appreciated, supported and proud of how far you've come.</p></section>
+<section><h2>7 little promises 🤝</h2><ul><li>I'll try to be someone you can talk to without hesitation.</li><li>I'll cheer for your achievements, big or small.</li><li>I'll be honest with you and always respect you.</li><li>I'll keep our silly jokes and memories alive.</li><li>I'll support your dreams and your choices.</li><li>I'll listen when you need to share something.</li><li>I'll keep valuing this friendship as the years go by.</li></ul></section>
+<section><h2>A little reminder 🫂</h2><p class="letter">You don't have to be happy and strong every single day. I hope you give yourself the same kindness you give to others. Whatever 2027 brings, I hope it brings you more good days than difficult ones, and people who make you feel seen and valued.</p></section>
+<section><h2>Thank you, Honey ✨</h2><p class="letter">Thank you for being a beautiful part of my life. Here's to more laughter, more random talks, more unforgettable memories and another year of friendship. I hope we look back at the end of 2027 and smile at how much we lived and learned.</p><p style="text-align:center;color:#e7caff;font-size:20px">Happy New Year, Honey! 💗</p></section>
+<p class="small">Made with care · 2027</p>
+</div>
+</main>
+<script>
+function openLetter(){const c=document.getElementById('content');c.classList.remove('hidden');setTimeout(()=>{document.querySelectorAll('section').forEach((s,i)=>setTimeout(()=>s.classList.add('show'),i*220));c.scrollIntoView({behavior:'smooth'});},80)}
+for(let i=0;i<16;i++){let e=document.createElement('div');e.className='heart';e.textContent=['♡','✦','♥'][i%3];e.style.left=(Math.random()*100)+'%';e.style.animationDelay=(Math.random()*9)+'s';e.style.fontSize=(12+Math.random()*17)+'px';document.body.appendChild(e)}
+</script>
+</body></html>
